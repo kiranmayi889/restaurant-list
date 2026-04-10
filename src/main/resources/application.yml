@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: restaurentList
+  jpa:
+    show-sql: true    
+    hibernate:
+      ddl-auto: update
+  profiles:
+    active: dev
+server:
+  port: 8701
+  
+#logging:
+#  level:
+#    root: TRACE
